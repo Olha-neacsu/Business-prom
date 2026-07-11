@@ -1,0 +1,339 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #22343d;
+  background: #fff;
+}
+
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+title {
+  font-weight: 700;
+  font-size: 32px;
+  text-align: center;
+  color: #22343d;
+}
+
+.logo-url {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 0.93;
+  color: #173a56;
+}
+
+.logo-icon {
+}
+
+.current {
+  font-weight: 600;
+}
+
+/* -------HEADER---------- */
+.header {
+}
+
+.header-nav {
+}
+
+.header-nav-list {
+}
+
+.header-nav-item {
+}
+
+.header-nav-link {
+  line-height: 1.75;
+  color: #22343d;
+}
+
+.header-btn-list {
+}
+
+.header-btn-item {
+}
+
+.header-btn {
+  background-color: transparent;
+  font-weight: 600;
+  text-align: center;
+  color: #173a56;
+}
+
+.header-btn:hover,
+.header-btn:focus {
+  color: #fff;
+  background: #02897a;
+  border-color: transparent;
+}
+
+/* -------HEADER---------- */
+
+/* -------HERO---------- */
+
+.hero {
+}
+
+.hero-title {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.5;
+  color: #22343d;
+}
+
+.hero-text {
+  font-size: 18px;
+  line-height: 1.56;
+  color: #22343d;
+}
+
+.hero-list {
+}
+
+.hero-list-item {
+}
+
+.hero-list-btn {
+}
+
+.hero-img {
+}
+
+/* -------HERO---------- */
+
+/* -------BESPOKE---------- */
+.bespoke {
+}
+
+.bespoke-title {
+}
+
+.bespoke-list {
+}
+
+.bespoke-item {
+}
+
+.bespoke-image {
+}
+
+.bespoke-subtitle {
+  font-weight: 600;
+  font-size: 22px;
+  color: #22343d;
+}
+
+.bespoke-text {
+  font-size: 16px;
+  line-height: 1.625;
+  color: #22343d;
+}
+
+.bespoke-btn {
+}
+/* -------BESPOKE---------- */
+
+/* -------MANAGEMENT---------- */
+.management {
+}
+
+.management-text {
+  font-weight: 600;
+  font-size: 16px;
+  color: #22343d;
+}
+
+.management-title {
+}
+
+.management-intro {
+}
+
+.management-list {
+}
+
+.management-item {
+}
+
+.management-item-subtitle {
+}
+
+.management-item-text {
+}
+
+.management-img {
+}
+/* -------MANAGEMENT---------- */
+
+/* -------SUPPORT---------- */
+.support {
+}
+.support-img {
+}
+.support-text {
+}
+.support-title {
+}
+.title {
+}
+.support-intro {
+}
+.support-list {
+}
+.support-list=item {
+}
+.support-list-img {
+}
+.support-list-text {
+}
+/* -------SUPPORT---------- */
+
+/* -------COLLABORATIVE---------- */
+.Collaborative {
+}
+.Collaborative-text {
+}
+.Collaborative-title {
+}
+.title {
+}
+.Collaborative-intro {
+}
+.Collaborative-list {
+}
+.Collaborative-list-item {
+}
+.Collaborative-item-subtitle {
+}
+.Collaborative-item-text {
+}
+/* -------COLLABORATIVE---------- */
+
+/* -------PROCESS---------- */
+.process {
+}
+.process-title {
+}
+.title {
+}
+.process-text {
+}
+.process-list {
+}
+.process-item {
+}
+.process-item-img {
+}
+.process-item-text {
+}
+.process-btn {
+}
+/* -------PROCESS---------- */
+
+/* -------STRATEGIES---------- */
+.strategies {
+}
+.strategies-title {
+}
+.strategies-intro {
+}
+.strategies-list {
+}
+.strategies-list-item {
+}
+.strategies-item-img {
+}
+.strategies-item-text {
+}
+.strategies-item-subtitle {
+}
+/* -------STRATEGIES---------- */
+
+/* -------PRICING---------- */
+.pricing {
+}
+.pricing-title {
+}
+.pricing-text {
+}
+.pricing-list {
+}
+.pricing-list-item {
+}
+.pricing-item-subtitle {
+}
+.pricing-item-text {
+}
+.pricing-item-amount {
+}
+.pricing-sublist {
+}
+.pricing-sublist-item {
+}
+/* -------PRICING---------- */
+
+/* -------REVIEWS---------- */
+.reviews {
+}
+.reviews-title {
+}
+.reviews-text {
+}
+.reviews-list {
+}
+.reviews-list-item {
+}
+.reviews-item-img {
+}
+.reviews-item-text {
+}
+.reviews-item-name {
+}
+.reviews-item-position {
+}
+/* -------REVIEWS---------- */
+
+/* -------JOIN---------- */
+.join {
+}
+.join-title {
+}
+.join-btn {
+}
+.join-img {
+}
+/* -------JOIN---------- */
+
+/* -------FOOTER---------- */
+
+/* -------FOOTER---------- */
